@@ -2,6 +2,7 @@
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35595-b31b1b.svg)](https://arxiv.org/abs/2611.35595)
 
 This repository contains the implementation and benchmarks for our paper *"ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees"*.
 
