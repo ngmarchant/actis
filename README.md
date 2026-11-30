@@ -198,12 +198,12 @@ If you use ACTIS in your research, please cite our arXiv preprint:
 
 ```bibtex
 @misc{marchant2026actis,
-  title         = {ACTIS: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees},
+  title         = {{ACTIS}: Adaptive Cascade Tuning for Semantic Filters with Statistical Guarantees},
   author        = {Neil Marchant and Renata Borovica-Gajic and Benjamin Rubinstein and Olga Ohrimenko},
   year          = {2026},
-  eprint        = {XXXX.XXXXX},
+  eprint        = {2611.35595},
   archivePrefix = {arXiv},
   primaryClass  = {cs.DB},
-  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+  url           = {https://arxiv.org/abs/2611.35595}
 }
 ```
